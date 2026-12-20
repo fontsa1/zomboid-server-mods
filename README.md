@@ -1,4 +1,4 @@
-# Joining our Zomboid server: mod setup
+# Joining the Zomboid server: mod setup
 
 Do these once, in order. It takes a while the first time, mostly waiting for Steam to download the mods.
 
